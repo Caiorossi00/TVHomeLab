@@ -220,10 +220,12 @@ controls.forEach((control, index) => {
   });
 });
 
-window.addEventListener('resize', updateTickerSpeed);
+// Área de partidas desativada (ver index.html)
+// window.addEventListener('resize', updateTickerSpeed);
 
 updateClock();
 setInterval(updateClock, 1000);
-loadMatches();
-setInterval(loadMatches, MATCHES_REFRESH_MS);
+// Área de partidas desativada (ver index.html)
+// loadMatches();
+// setInterval(loadMatches, MATCHES_REFRESH_MS);
 selectControl(0);
