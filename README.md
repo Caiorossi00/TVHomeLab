@@ -7,6 +7,7 @@ O TVHomeLab é um projeto experimental que substitui a interface visual padrão 
 A interface é renderizada localmente dentro de um aplicativo Android nativo. Não depende de um servidor web ou de uma conexão com a internet para exibir a home.
 
 ![UI](app/src/main/assets/images/UI.png)
+
 ## Objetivos
 
 - Criar uma interface inicial personalizada para a TV.
@@ -242,12 +243,6 @@ Os principais pontos de manutenção são:
 ### Por que WebView?
 
 A interface é predominantemente visual. HTML e CSS facilitam o ajuste de posicionamento, dimensões, transparências, imagens e foco sem exigir a reconstrução de layouts nativos.
-
-### Por que não utilizar React?
-
-React também poderia ser executado dentro do WebView. Entretanto, para a interface atual, HTML, CSS e JavaScript são suficientes e dispensam dependências adicionais e uma etapa de build frontend.
-
-A adoção de React continua sendo uma opção caso o projeto passe a exigir componentes reutilizáveis, estado mais complexo ou uma estrutura maior de interface.
 
 ### Por que manter Kotlin?
 
